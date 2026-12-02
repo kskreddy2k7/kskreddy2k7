@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="130" viewBox="0 0 1440 130" role="img" aria-labelledby="title desc">
+<title id="title">Technology stack</title>
+<desc id="desc">07 / Tools and foundations: Technology stack</desc>
+<rect width="1440" height="130" fill="#242321"/>
+
+<text x="56" y="44" fill="#E9A36D" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.8">07 / TOOLS AND FOUNDATIONS</text>
+<text x="56" y="91" fill="#F8F7F4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="-0.5">Technology stack</text>
+<path d="M56 111h1328" stroke="#4B4742" stroke-width="1"/>
+<path d="M56 111h74" stroke="#E9A36D" stroke-width="3"/>
+<circle cx="1384" cy="111" r="3" fill="#E9A36D"/>
+
+</svg>

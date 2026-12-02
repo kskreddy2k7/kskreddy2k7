@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="320" viewBox="0 0 700 320" role="img" aria-labelledby="title desc">
+<title id="title">Nizam's Royal Restaurant</title>
+<desc id="desc">Nizam's Royal Restaurant: An interactive restaurant website with immersive visual storytelling and animation. Technologies: REACT, TYPESCRIPT, VITE, THREE.JS.</desc>
+<rect width="700" height="320" fill="#242321"/>
+
+<rect x="0.5" y="0.5" width="699" height="319" rx="18" fill="#242321" stroke="#4B4742"/>
+<path d="M452 1h229a18 18 0 0 1 18 18v282a18 18 0 0 1-18 18H452c35-72 35-246 0-318Z" fill="#302E2B"/>
+<text x="30" y="42" fill="#E9A36D" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.25">PERSONAL PROJECT  /  DIGITAL EXPERIENCE</text>
+<text x="30" y="93" fill="#F8F7F4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="27" font-weight="600" letter-spacing="-0.35">Nizam's Royal Restaurant</text>
+<text x="30" y="119" fill="#B8B1A8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400"><tspan x="30" dy="0">An interactive restaurant website with immersive</tspan><tspan x="30" dy="19">visual storytelling and animation.</tspan></text>
+<path d="M30 222h380" stroke="#4B4742" stroke-width="1"/>
+<text x="30" y="252" fill="#B8B1A8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="0.7">REACT   TYPESCRIPT   VITE   THREE.JS</text>
+<path d="M30 282h34" stroke="#E9A36D" stroke-width="3"/>
+<circle cx="68" cy="282" r="3" fill="#E9A36D"/>
+
+<path d="M487 248V153c0-57 37-91 81-91s81 34 81 91v95M470 248h196" fill="none" stroke="#F8F7F4" stroke-width="2.2"/>
+<path d="M507 248v-74c0-43 25-71 61-71s61 28 61 71v74" fill="none" stroke="#4B4742" stroke-width="2"/>
+<path d="M531 248v-49c0-26 15-42 37-42s37 16 37 42v49" fill="none" stroke="#E9A36D" stroke-width="2.5"/>
+<circle cx="568" cy="126" r="5" fill="#E9A36D"/>
+
+
+</svg>

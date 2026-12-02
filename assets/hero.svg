@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="420" viewBox="0 0 1440 420" role="img" aria-labelledby="title desc">
+<title id="title">Kata Sai Kranthu Reddy — AI and Machine Learning student, full-stack developer, product builder</title>
+<desc id="desc">Warm editorial hero with the developer name, professional roles, engineering tagline, and restrained geometric orange details.</desc>
+<rect width="1440" height="420" fill="#F8F7F4"/>
+
+<path d="M1010 0h430v420h-430c88-98 92-230 0-420Z" fill="#F1EEE8"/>
+<path d="M1110 0c-47 99-37 241 18 420M1200 0c-34 96-26 244 20 420M1290 0c-20 98-16 243 20 420" fill="none" stroke="#D8D2C8" stroke-width="1"/>
+<path d="M980 68c80-55 184-55 264 0s184 55 264 0M970 98c84-58 192-58 276 0s192 58 276 0" fill="none" stroke="#D8D2C8" stroke-width="1"/>
+<circle cx="1192" cy="210" r="118" fill="none" stroke="#D8D2C8" stroke-width="1"/>
+<circle cx="1192" cy="210" r="83" fill="none" stroke="#D8D2C8" stroke-width="1"/>
+<circle cx="1192" cy="210" r="6" fill="#D9773B"/>
+<path d="M1074 210h236M1192 92v236" stroke="#D8D2C8" stroke-width="1"/>
+<path d="M1060 321h246" stroke="#D9773B" stroke-width="3"/>
+<circle cx="1306" cy="321" r="4" fill="#D9773B"/>
+<path d="M84 67h38M84 67v38M1356 355h-38M1356 355v-38" fill="none" stroke="#D9773B" stroke-width="2"/>
+<text x="92" y="113" fill="#77716B" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="2">KSKR / ENGINEERING NOTES</text>
+<text x="88" y="207" fill="#242321" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="53" font-weight="600" letter-spacing="-1.6">Kata Sai Kranthu</text>
+<text x="88" y="269" fill="#242321" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="53" font-weight="600" letter-spacing="-1.6">Reddy</text>
+<rect x="91" y="292" width="44" height="4" rx="2" fill="#D9773B"/>
+<text x="91" y="333" fill="#77716B" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="1.1">AI &amp; MACHINE LEARNING STUDENT  /  FULL-STACK DEVELOPER</text>
+<text x="91" y="359" fill="#77716B" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="1.1">PRODUCT BUILDER</text>
+<text x="91" y="396" fill="#242321" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0">Understand the problem. Build the solution. Make it better.</text>
+<text x="1200" y="379" fill="#77716B" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.5">01  /  BUILD WITH INTENT</text>
+
+</svg>

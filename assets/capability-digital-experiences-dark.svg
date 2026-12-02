@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="240" viewBox="0 0 640 240" role="img" aria-labelledby="title desc">
+<title id="title">Digital Experiences</title>
+<desc id="desc">Building clear, interactive interfaces that make software feel considered, approachable, and useful.</desc>
+<rect width="640" height="240" fill="#242321"/>
+
+<rect x="1" y="1" width="638" height="238" rx="16" fill="#242321" stroke="#4B4742"/>
+<rect x="25" y="26" width="38" height="3" rx="1.5" fill="#E9A36D"/>
+<text x="25" y="59" fill="#B8B1A8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">03 / DESIGN</text>
+<text x="25" y="103" fill="#F8F7F4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="-0.3">Digital Experiences</text>
+<text x="25" y="131" fill="#B8B1A8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400"><tspan x="25" dy="0">Building clear, interactive interfaces that</tspan><tspan x="25" dy="20">make software feel considered, approachable,</tspan><tspan x="25" dy="20">and useful.</tspan></text>
+
+<path d="M446 159c24-47 47-70 70-70s46 23 70 70" fill="none" stroke="#4B4742" stroke-width="2"/>
+<path d="M446 159h140M460 159v25m112-25v25" stroke="#F8F7F4" stroke-width="2"/>
+<path d="M466 142c19-20 38-20 57 0s38 20 57 0" fill="none" stroke="#E9A36D" stroke-width="3"/>
+<circle cx="523" cy="116" r="6" fill="#E9A36D"/>
+
+
+</svg>
