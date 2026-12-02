@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="240" viewBox="0 0 1440 240" role="img" aria-labelledby="title desc">
+<title id="title">Developer philosophy</title>
+<desc id="desc">Understand the problem. Build the solution. Make it better.</desc>
+<rect width="1440" height="240" fill="#242321"/>
+
+<rect x="1" y="1" width="1438" height="238" rx="18" fill="#302E2B" stroke="#4B4742"/>
+<path d="M70 45v150" stroke="#E9A36D" stroke-width="4"/>
+<text x="104" y="57" fill="#E9A36D" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.7">A WORKING PRINCIPLE</text>
+<text x="101" y="119" fill="#F8F7F4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="33" font-weight="500" letter-spacing="-0.5">Understand the problem.</text>
+<text x="101" y="163" fill="#F8F7F4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="33" font-weight="500" letter-spacing="-0.5">Build the solution. Make it better.</text>
+<circle cx="1290" cy="119" r="59" fill="none" stroke="#4B4742" stroke-width="1.5"/>
+<circle cx="1290" cy="119" r="39" fill="none" stroke="#4B4742" stroke-width="1.5"/>
+<path d="M1231 119h118M1290 60v118" stroke="#4B4742" stroke-width="1"/>
+<circle cx="1290" cy="119" r="6" fill="#E9A36D"/>
+<path d="M1300 69l42-22" stroke="#E9A36D" stroke-width="2"/>
+
+</svg>

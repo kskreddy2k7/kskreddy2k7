@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="320" viewBox="0 0 700 320" role="img" aria-labelledby="title desc">
+<title id="title">Builderestate</title>
+<desc id="desc">Builderestate: A real-estate marketplace application with buyer and seller workflows. Technologies: REACT, NODE.JS, EXPRESS, PRISMA, POSTGRESQL.</desc>
+<rect width="700" height="320" fill="#242321"/>
+
+<rect x="0.5" y="0.5" width="699" height="319" rx="18" fill="#242321" stroke="#4B4742"/>
+<path d="M452 1h229a18 18 0 0 1 18 18v282a18 18 0 0 1-18 18H452c35-72 35-246 0-318Z" fill="#302E2B"/>
+<text x="30" y="42" fill="#E9A36D" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.25">PERSONAL PROJECT  /  REAL ESTATE</text>
+<text x="30" y="93" fill="#F8F7F4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="27" font-weight="600" letter-spacing="-0.35">Builderestate</text>
+<text x="30" y="119" fill="#B8B1A8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400"><tspan x="30" dy="0">A real-estate marketplace application with buyer</tspan><tspan x="30" dy="19">and seller workflows.</tspan></text>
+<path d="M30 222h380" stroke="#4B4742" stroke-width="1"/>
+<text x="30" y="252" fill="#B8B1A8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="0.7">REACT   NODE.JS   EXPRESS   PRISMA   POSTGRESQL</text>
+<path d="M30 282h34" stroke="#E9A36D" stroke-width="3"/>
+<circle cx="68" cy="282" r="3" fill="#E9A36D"/>
+
+<path d="M470 248V153l63-51 63 51v95M596 248v-72l39-31 39 31v72" fill="none" stroke="#F8F7F4" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M490 248v-58h34v58m31 0v-57h22v57m43-1v-37h25v37" fill="none" stroke="#4B4742" stroke-width="2"/>
+<path d="M453 249h237M533 102V78h31v49" fill="none" stroke="#E9A36D" stroke-width="2.5"/>
+<circle cx="655" cy="110" r="14" fill="none" stroke="#4B4742" stroke-width="1.5"/>
+
+
+</svg>

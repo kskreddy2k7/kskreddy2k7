@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="320" viewBox="0 0 700 320" role="img" aria-labelledby="title desc">
+<title id="title">i2flow</title>
+<desc id="desc">i2flow: A digital product and interactive platform for considered, modern web experiences. Technologies: REACT, TYPESCRIPT, VITE, SUPABASE.</desc>
+<rect width="700" height="320" fill="#242321"/>
+
+<rect x="0.5" y="0.5" width="699" height="319" rx="18" fill="#242321" stroke="#4B4742"/>
+<path d="M452 1h229a18 18 0 0 1 18 18v282a18 18 0 0 1-18 18H452c35-72 35-246 0-318Z" fill="#302E2B"/>
+<text x="30" y="42" fill="#E9A36D" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.25">PERSONAL PROJECT  /  PRODUCT STUDIO</text>
+<text x="30" y="93" fill="#F8F7F4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="27" font-weight="600" letter-spacing="-0.35">i2flow</text>
+<text x="30" y="119" fill="#B8B1A8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400"><tspan x="30" dy="0">A digital product and interactive platform for</tspan><tspan x="30" dy="19">considered, modern web experiences.</tspan></text>
+<path d="M30 222h380" stroke="#4B4742" stroke-width="1"/>
+<text x="30" y="252" fill="#B8B1A8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="0.7">REACT   TYPESCRIPT   VITE   SUPABASE</text>
+<path d="M30 282h34" stroke="#E9A36D" stroke-width="3"/>
+<circle cx="68" cy="282" r="3" fill="#E9A36D"/>
+
+<path d="M463 112h66c28 0 42 17 42 40v10c0 25 16 42 42 42h42" fill="none" stroke="#4B4742" stroke-width="14" stroke-linecap="round"/>
+<path d="M463 112h66c28 0 42 17 42 40v10c0 25 16 42 42 42h42" fill="none" stroke="#F8F7F4" stroke-width="2"/>
+<circle cx="463" cy="112" r="13" fill="#302E2B" stroke="#E9A36D" stroke-width="3"/>
+<circle cx="613" cy="202" r="13" fill="#302E2B" stroke="#E9A36D" stroke-width="3"/>
+<path d="M479 229c24-24 47-24 70 0s47 24 70 0" fill="none" stroke="#B8B1A8" stroke-width="1.5"/>
+
+
+</svg>
