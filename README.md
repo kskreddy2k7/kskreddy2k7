@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://kskreddy2k7.github.io/kranthu-ai-portfolio/">PORTFOLIO</a>
+  <a href="https://kskreddy2k7.github.io/kskrportfolio/">PORTFOLIO</a>
   &nbsp; / &nbsp;
   <a href="https://github.com/kskreddy2k7">GITHUB</a>
   &nbsp; / &nbsp;
@@ -160,14 +160,14 @@ The first four projects are the current focus of this showcase.
 
 ## 06 / Portfolio
 
-<a href="https://kskreddy2k7.github.io/kranthu-ai-portfolio/">
+<a href="https://kskreddy2k7.github.io/kskrportfolio/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-showcase-dark.svg">
     <img src="assets/portfolio-showcase.svg" width="100%" alt="Current portfolio: Kranthu AI Portfolio — a dedicated home for work across AI, software, and product building.">
   </picture>
 </a>
 
-**Current portfolio:** [Open the live portfolio](https://kskreddy2k7.github.io/kranthu-ai-portfolio/) · [View its repository](https://github.com/kskreddy2k7/kranthu-ai-portfolio)
+**Current portfolio:** [Open the live portfolio](https://kskreddy2k7.github.io/kskrportfolio/) · [View its repository](https://github.com/kskreddy2k7/kskrportfolio)
 
 **Previous portfolio:** [kskreddy](https://github.com/kskreddy2k7/kskreddy) — kept separate from the current portfolio and project collections.
 
@@ -214,7 +214,7 @@ The following tools and areas are confirmed by the project documentation and rep
 </picture>
 
 <p align="center">
-  <a href="https://kskreddy2k7.github.io/kranthu-ai-portfolio/">PORTFOLIO</a>
+  <a href="https://kskreddy2k7.github.io/kskrportfolio/">PORTFOLIO</a>
   &nbsp; / &nbsp;
   <a href="https://www.linkedin.com/in/kata-sai-kranthu-reddy-b02848377">LINKEDIN</a>
   &nbsp; / &nbsp;
