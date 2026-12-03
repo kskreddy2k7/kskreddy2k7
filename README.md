@@ -1,7 +1,10 @@
 # KATA SAI KRANTHU REDDY
 
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Kata Sai Kranthu Reddy | AI & Machine Learning Developer"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="tools/assets/hero-dark.png"/>
+    <img src="tools/assets/hero-light.png" width="100%" alt="Kata Sai Kranthu Reddy | AI & Machine Learning Developer"/>
+  </picture>
 </p>
 
 <h3 align="center">
@@ -231,5 +234,8 @@ I'm open to connecting with developers, learning from experienced engineers, par
 </p>
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Building the future through technology"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="tools/assets/footer-dark.png"/>
+    <img src="tools/assets/footer-light.png" width="100%" alt="Building the future through technology"/>
+  </picture>
 </p>
