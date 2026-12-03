@@ -174,17 +174,41 @@ I'm working towards becoming an industry-ready AI/ML and Software Engineer.
 
 ---
 
+
+---
+
 ## GITHUB ACTIVITY
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=kskreddy2k7&show_icons=true&hide_border=true&theme=transparent&rank_icon=github](https://github-readme-stats.vercel.app/api?username=kskreddy2k7\&show_icons=true\&hide_border=true\&theme=transparent\&rank_icon=github)" height="170" alt="GitHub Statistics"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kskreddy2k7&layout=compact&hide_border=true&theme=transparent&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=kskreddy2k7\&layout=compact\&hide_border=true\&theme=transparent\&langs_count=8)" height="170" alt="Most Used Languages"/> \</p>
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=kskreddy2k7&show_icons=true&theme=transparent&hide_border=true"
+    height="165"
+    alt="GitHub Statistics"
+  />
+</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=kskreddy2k7&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=kskreddy2k7\&theme=transparent\&hide_border=true)" width="75%" alt="GitHub Contribution Streak"/> \</p>
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=kskreddy2k7&layout=compact&theme=transparent&hide_border=true&langs_count=8"
+    height="165"
+    alt="Most Used Languages"
+  />
+</p>
 
-\<p align="center">   \<img src="[https://ghchart.rshah.org/409ba5/kskreddy2k7](https://ghchart.rshah.org/409ba5/kskreddy2k7)" width="95%" alt="GitHub Contribution Calendar"/> \</p>
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=kskreddy2k7&theme=transparent&hide_border=true"
+    width="75%"
+    alt="GitHub Contribution Streak"
+  />
+</p>
 
-\<p align="center">
-&#x20; \<sub>Consistency, continuous learning, and building one commit at a time.\</sub>
-\</p>
+<p align="center">
+  <sub>Learning, building and improving every day.</sub>
+</p>
+
+---
+
 
 
 ## LET'S CONNECT
