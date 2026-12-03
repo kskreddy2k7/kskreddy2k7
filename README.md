@@ -1,224 +1,142 @@
+# Kata Sai Kranthu Reddy
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero.svg" width="100%" alt="Kata Sai Kranthu Reddy — AI and Machine Learning student, full-stack developer, and product builder. Understand the problem. Build the solution. Make it better.">
+  <img src="assets/hero.svg" width="100%" alt="Kata Sai Kranthu Reddy — AI and Machine Learning student, full-stack developer, and product builder.">
 </picture>
 
 <p align="center">
+  <strong>AI & Machine Learning Student | Software Developer | Product Builder</strong>
+</p>
+
+<p align="center">
   <a href="https://kskreddy2k7.github.io/kskrportfolio/">PORTFOLIO</a>
-  &nbsp; / &nbsp;
+  &nbsp; · &nbsp;
   <a href="https://github.com/kskreddy2k7">GITHUB</a>
-  &nbsp; / &nbsp;
+  &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/kata-sai-kranthu-reddy-b02848377">LINKEDIN</a>
 </p>
 
-## 02 / Introduction
+---
 
-I am **Kata Sai Kranthu Reddy**, pursuing a B.Tech in Artificial Intelligence & Machine Learning. I build complete applications: thoughtful frontend experiences, dependable backend systems, API integrations, and products shaped around real problems.
+## About Me
 
-I am currently building **i2flow** and growing my practice in AI engineering, full-stack development, and product engineering. I enjoy learning how intelligent systems can become useful, well-made software.
+Hi! I'm **Kata Sai Kranthu Reddy**, pursuing a B.Tech in Artificial Intelligence and Machine Learning.
 
-## 03 / What I Build
+I'm passionate about building practical software, exploring intelligent technologies, and transforming ideas into useful digital products.
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="assets/capability-intelligent-applications-dark.svg">
-        <img src="assets/capability-intelligent-applications.svg" width="100%" alt="Intelligent Applications — exploring practical AI and data-informed software, from learning systems to useful product features.">
-      </picture>
-    </td>
-    <td width="33%" valign="top">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="assets/capability-full-stack-products-dark.svg">
-        <img src="assets/capability-full-stack-products.svg" width="100%" alt="Full-Stack Products — connecting responsive interfaces, application logic, APIs, and data into complete product experiences.">
-      </picture>
-    </td>
-    <td width="33%" valign="top">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="assets/capability-digital-experiences-dark.svg">
-        <img src="assets/capability-digital-experiences.svg" width="100%" alt="Digital Experiences — building clear, interactive interfaces that make software feel considered, approachable, and useful.">
-      </picture>
-    </td>
-  </tr>
-</table>
+My interests include:
 
-## 04 / Featured Personal Projects
+- Artificial Intelligence and Machine Learning
+- Generative AI and intelligent applications
+- Full-Stack Web Development
+- Software Engineering and Product Development
+- Creative UI/UX and Interactive Experiences
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-personal-dark.svg">
-  <img src="assets/section-personal.svg" width="100%" alt="Section 04: Personal projects — selected work.">
-</picture>
+I enjoy working across the development lifecycle — from understanding a problem and designing a solution to building, testing, and improving the final product.
 
-The first four projects are the current focus of this showcase.
+---
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/kskreddy2k7/COLLEGENTRA">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-collegentra-dark.svg">
-          <img src="assets/card-collegentra.svg" width="100%" alt="COLLEGENTRA — student-first college and course discovery, comparison, and guidance platform. Python, Flask, SQLite, Pandas.">
-        </picture>
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/kskreddy2k7/i2flow">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-i2flow-dark.svg">
-          <img src="assets/card-i2flow.svg" width="100%" alt="i2flow — digital product and interactive platform. React, TypeScript, Vite, Supabase.">
-        </picture>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/kskreddy2k7/Builderestate">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-builderestate-dark.svg">
-          <img src="assets/card-builderestate.svg" width="100%" alt="Builderestate — real-estate marketplace application. React, Node.js, Express, Prisma, PostgreSQL.">
-        </picture>
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/kskreddy2k7/ai-resume-screening-system">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-resume-dark.svg">
-          <img src="assets/card-resume.svg" width="100%" alt="AI Resume Screening System — resume analysis using ATS-style heuristics and job-description keyword matching; React, TypeScript, Vite.">
-        </picture>
-      </a>
-    </td>
-  </tr>
-</table>
+# 01. College Assignments & Coursework
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/kskreddy2k7/-Sri-Sai-Traders-website">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-srisai-dark.svg">
-          <img src="assets/card-srisai.svg" width="100%" alt="Sri Sai Traders — responsive website for a local retail business, with product information and WhatsApp-based ordering. HTML, CSS, JavaScript.">
-        </picture>
-      </a>
-      <p align="center"><a href="https://srisaitraders-kurnool.netlify.app/">VISIT THE LIVE WEBSITE</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/kskreddy2k7/nizams-royal-restaurant">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-nizams-dark.svg">
-          <img src="assets/card-nizams.svg" width="100%" alt="Nizam's Royal Restaurant — interactive restaurant website with immersive visual storytelling and animation. React, TypeScript, Vite, Three.js.">
-        </picture>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/kskreddy2k7/PUPPPY">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-pupppy-dark.svg">
-          <img src="assets/card-pupppy.svg" width="100%" alt="PUPPPY — Python and PySide6 desktop companion with cursor interaction, play, moods, routines, sounds, wellness reminders, and customizable settings.">
-        </picture>
-      </a>
-    </td>
-    <td width="50%" valign="top"></td>
-  </tr>
-</table>
+A collection of academic projects, programming assignments, practical implementations, and coding exercises developed throughout my learning journey.
 
-**Also being verified:** KSKR AI Voice Operating System is a previously used project name, but a currently accessible public repository has not been confirmed. It is intentionally not linked or listed as a confirmed repository.
+| Project | Description | Repository |
+|---|---|---|
+| **CineBook** | Python-based desktop movie booking application | [View Repository](https://github.com/kskreddy2k7/CineBook) |
+| **HelloApp** | Beginner Java application exploring programming fundamentals | [View Repository](https://github.com/kskreddy2k7/HelloApp) |
+| **OOPS Banner App** | Java project demonstrating Object-Oriented Programming concepts | [View Repository](https://github.com/kskreddy2k7/-OOPSBannerApp) |
+| **Java Week Practice** | Weekly Java programming exercises and problem-solving practice | [View Repository](https://github.com/kskreddy2k7/java-week-practice) |
+| **TicTacToe App** | Java-based game implementing board logic and move validation | [View Repository](https://github.com/kskreddy2k7/TicTacToe-App) |
+| **Step Semester 3** | Semester coursework and weekly programming topics | [View Repository](https://github.com/kskreddy2k7/Step_semester_3) |
 
-## 05 / Academic & Collaborative Work
+---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-academic-dark.svg">
-  <img src="assets/section-academic.svg" width="100%" alt="Section 05: Academic and collaborative work — learning in practice.">
-</picture>
+# 02. Products I Created
 
-### Team projects
+Independent projects, applications, platforms, and digital solutions developed through experimentation, creativity, and practical software engineering.
 
-- [SIH](https://github.com/kskreddy2k7/SIH) — Smart India Hackathon team project. **My role: Full-Stack Development.**
-- [LIFETWIN-AI](https://github.com/kskreddy2k7/LIFETWIN-AI) — academic team project. **My role: Full-Stack Development.**
+| Product | Description | Repository |
+|---|---|---|
+| **COLLEGENTRA** | College discovery, comparison, and education guidance platform | [View Repository](https://github.com/kskreddy2k7/COLLEGENTRA) |
+| **AI Resume Screening System** | Resume analysis and job-description matching application | [View Repository](https://github.com/kskreddy2k7/ai-resume-screening-system) |
+| **Builderestate** | Real estate marketplace and property platform | [View Repository](https://github.com/kskreddy2k7/Builderestate) |
+| **i2flow** | Digital product and software development initiative | [View Repository](https://github.com/kskreddy2k7/i2flow) |
+| **Kranthu AI Portfolio** | Previous cinematic developer portfolio featuring interactive experiences | [View Repository](https://github.com/kskreddy2k7/kranthu-ai-portfolio) |
+| **KSKR Portfolio** | My current personal developer portfolio | [View Repository](https://github.com/kskreddy2k7/kskrportfolio) |
+| **Nizam's Royal Restaurant** | Interactive restaurant website and digital experience | [View Repository](https://github.com/kskreddy2k7/nizams-royal-restaurant) |
+| **Sri Sai Traders Website** | Website developed for a local retail business | [View Repository](https://github.com/kskreddy2k7/-Sri-Sai-Traders-website) |
+| **PUPPPY** | Interactive desktop companion application | [View Repository](https://github.com/kskreddy2k7/PUPPPY) |
 
-### Desktop applications
+### Featured Live Experiences
 
-<a href="https://github.com/kskreddy2k7/CineBook">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/card-cinebook-dark.svg">
-    <img src="assets/card-cinebook.svg" width="49%" alt="CineBook — Python and Tkinter desktop cinema-booking application with SQLite.">
-  </picture>
-</a>
+- 🌐 [KSKR Portfolio](https://kskreddy2k7.github.io/kskrportfolio/)
+- 🛒 [Sri Sai Traders](https://srisaitraders-kurnool.netlify.app/)
+- 🌌 [Kranthu AI — Previous Portfolio](https://kskreddy2k7.github.io/kranthu-ai-portfolio/)
 
-### Programming practice
+---
 
-- [-OOPSBannerApp](https://github.com/kskreddy2k7/-OOPSBannerApp) — Java and object-oriented programming fundamentals.
-- [java-week-practice](https://github.com/kskreddy2k7/java-week-practice) — weekly Java exercises and problem-solving practice.
-- [HelloApp](https://github.com/kskreddy2k7/HelloApp) — introductory Java application.
-- [TicTacToe-App](https://github.com/kskreddy2k7/TicTacToe-App) — Java exercise in validating a Tic-Tac-Toe board move.
+# 03. Hackathons & Websites
 
-### Academic coursework
+Collaborative projects, hackathon submissions, and application development focused on exploring real-world challenges and building practical solutions.
 
-- [Step_semester_3](https://github.com/kskreddy2k7/Step_semester_3) — semester coursework.
-- [EvoDoc-Flow](https://github.com/kskreddy2k7/EvoDoc-Flow) — academic project exploring digital clinical workflows.
+| Project | Description | Repository |
+|---|---|---|
+| **SYNTRA — SIH** | Smart India Hackathon project developed around cybersecurity and AI concepts | [View Repository](https://github.com/kskreddy2k7/SIH) |
+| **LifeTwin AI** | Collaborative AI-powered Digital Twin project | [View Repository](https://github.com/kskreddy2k7/LIFETWIN-AI) |
+| **EvoDoc Flow** | Digital clinical workflow and healthcare application project | [View Repository](https://github.com/kskreddy2k7/EvoDoc-Flow) |
 
-## 06 / Portfolio
+---
 
-<a href="https://kskreddy2k7.github.io/kskrportfolio/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-showcase-dark.svg">
-    <img src="assets/portfolio-showcase.svg" width="100%" alt="Current portfolio: Kranthu AI Portfolio — a dedicated home for work across AI, software, and product building.">
-  </picture>
-</a>
+## Technology Stack
 
-**Current portfolio:** [Open the live portfolio](https://kskreddy2k7.github.io/kskrportfolio/) · [View its repository](https://github.com/kskreddy2k7/kskrportfolio)
+Technologies and tools I work with and continue to explore.
 
-**Previous portfolio:** [kskreddy](https://github.com/kskreddy2k7/kskreddy) — kept separate from the current portfolio and project collections.
+| Category | Technologies |
+|---|---|
+| **Programming Languages** | Python, Java, C, C++, JavaScript, TypeScript |
+| **Frontend Development** | HTML5, CSS3, React, Tailwind CSS, Vite |
+| **Backend Development** | Python, Flask, Node.js, Express.js, REST APIs |
+| **AI & Data Science** | Machine Learning, Scikit-learn, Pandas, NumPy |
+| **Databases** | SQLite, PostgreSQL, Firebase, Supabase |
+| **Development Tools** | Git, GitHub, VS Code, Android Studio |
+| **Deployment** | GitHub Pages, Netlify, Vercel |
 
-## 07 / Technology Stack
+---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-stack-dark.svg">
-  <img src="assets/section-stack.svg" width="100%" alt="Section 07: Technology stack — tools and foundations.">
-</picture>
+## Currently Exploring
 
-The following tools and areas are confirmed by the project documentation and repository details, or were supplied as part of my current toolkit.
+- Generative AI and Large Language Models
+- AI Agents and intelligent applications
+- Machine Learning Engineering
+- Full-Stack Software Architecture
+- Data Structures and Algorithms
+- Building scalable software products
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/technology-stack-dark.svg">
-  <img src="assets/technology-stack.svg" width="100%" alt="Technology stack: Programming—Python, Java, C, C++, JavaScript, TypeScript. Frontend—React, HTML, CSS, Tailwind CSS, Vite. Backend—Flask, Node.js, Express.js, REST APIs. AI and Data—Machine Learning, Scikit-learn, Pandas, NumPy. Databases—SQLite, PostgreSQL, Firebase, Supabase. Tools—Git, GitHub, VS Code, Android Studio, Netlify, Vercel.">
-</picture>
+---
 
-| Area | Technologies |
-|:--|:--|
-| **Programming** | Python · Java · C · C++ · JavaScript · TypeScript |
-| **Frontend** | React · HTML · CSS · Tailwind CSS · Vite |
-| **Backend** | Flask · Node.js · Express.js · REST APIs |
-| **AI & Data** | Machine Learning · Scikit-learn · Pandas · NumPy |
-| **Databases** | SQLite · PostgreSQL · Firebase · Supabase |
-| **Tools** | Git · GitHub · VS Code · Android Studio · Netlify · Vercel |
+## Let's Connect
 
-## 08 / Currently Exploring
-
-`Generative AI` &nbsp; `LLM applications` &nbsp; `AI agents` &nbsp; `Machine Learning Engineering`<br>
-`Data Structures and Algorithms` &nbsp; `Full-Stack Architecture` &nbsp; `System Design`
-
-## 09 / Developer Philosophy
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/developer-philosophy-dark.svg">
-  <img src="assets/developer-philosophy.svg" width="100%" alt="Understand the problem. Build the solution. Make it better.">
-</picture>
-
-## 10 / Connect
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-connect-dark.svg">
-  <img src="assets/section-connect.svg" width="100%" alt="Section 10: Connect — open channels.">
-</picture>
+I'm always interested in learning, collaborating, and building meaningful technology.
 
 <p align="center">
-  <a href="https://kskreddy2k7.github.io/kskrportfolio/">PORTFOLIO</a>
-  &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/kata-sai-kranthu-reddy-b02848377">LINKEDIN</a>
-  &nbsp; / &nbsp;
-  <a href="https://github.com/kskreddy2k7">GITHUB</a>
+  <a href="https://kskreddy2k7.github.io/kskrportfolio/">
+    <strong>🌐 Portfolio</strong>
+  </a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/kskreddy2k7">
+    <strong>💻 GitHub</strong>
+  </a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/kata-sai-kranthu-reddy-b02848377">
+    <strong>💼 LinkedIn</strong>
+  </a>
+</p>
+
+<p align="center">
+  <strong>Understand the problem. Build the solution. Make it better.</strong>
+  <br>
+  <sub>Building today. Learning every day. Creating what's next.</sub>
 </p>
 
 <picture>
