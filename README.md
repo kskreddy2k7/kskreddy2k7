@@ -126,7 +126,7 @@ I believe good software starts with understanding a real problem. My focus is on
 
 | Area | Building With | Working Knowledge | Currently Learning |
 |:--|:--|:--|:--|
-| **Programming** | Python, TypeScript, JavaScript | Java, HTML5, CSS3 | C, C++ |
+| **Programming** | Python, TypeScript, JavaScript | Java, HTML5, CSS3 | C, C++,python |
 | **Frontend** | React, Vite, Tailwind CSS | Three.js (`@react-three/fiber`), GSAP, Framer Motion | Next.js, Accessible UI |
 | **Backend** | Flask, Node.js | Express.js, REST APIs | Scalable API Design |
 | **Databases** | SQLite, Supabase | PostgreSQL, Prisma ORM | Query Optimization |
